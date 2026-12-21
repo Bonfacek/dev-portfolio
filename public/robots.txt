@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bonfacek.github.io/dev-portfolio/sitemap.xml

@@ -3,8 +3,8 @@ import { FaReact, FaJava, FaDocker } from "react-icons/fa"
 import { SiNextdotjs, SiSpringboot, SiMongodb } from "react-icons/si"
 
 const stats = [
-  { value: "1+",   label: "Years\nExperience"    },
-  { value: "5+",   label: "Projects\nCompleted"  },
+  { value: "3+",   label: "Years\nExperience"    },
+  { value: "10+",   label: "Projects\nCompleted"  },
   { value: "3+",   label: "Technologies"         },
   { value: "100%", label: "Client\nSatisfaction" },
 ]
