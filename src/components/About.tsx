@@ -336,7 +336,7 @@ const About: React.FC = () => {
   return (
     <section
       id="about"
-      className="min-h-0 flex flex-col items-center justify-start bg-gradient-to-r from-black via-emerald-950 to-black px-4 lg:px-10 py-5"
+      className="min-h-0 flex flex-col items-center justify-start bg-gradient-to-r from-black via-emerald-950 to-black px-4 lg:px-5 py-5"
     >
       <div className="text-center mb-10">
         <h2 className="text-4xl font-bold text-emerald-400 mb-2">About Me</h2>

@@ -22,7 +22,7 @@ const socials = [
   {
     name: "Twitter",
     handle: "@karanis",
-    href: "https://x.com/karanis",
+    href: "https://x.com/karani65605",
     icon: <FaTwitter size={22} />,
     color: "#1d9bf0",
   },

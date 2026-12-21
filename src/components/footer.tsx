@@ -20,7 +20,7 @@ const Footer: React.FC<FooterProps> = ({ onViewRates }) => {
   const socials = [
     { href: "https://github.com/Bonfacek",      icon: <FaGithub size={18} />,   color: "#ffffff",  label: "GitHub"   },
     { href: "https://www.linkedin.com/in/karani-bonface-425968331/", icon: <FaLinkedin size={18} />, color: "#0a66c2",  label: "LinkedIn" },
-    { href: "https://x.com/karanis",     icon: <FaTwitter size={18} />,  color: "#1d9bf0",  label: "Twitter"  },
+    { href: "https://x.com/karani65605",     icon: <FaTwitter size={18} />,  color: "#1d9bf0",  label: "Twitter"  },
     { href: "https://wa.me/254700581386",      icon: <FaWhatsapp size={18} />, color: "#25d366",  label: "WhatsApp" },
     { href: "mailto:karaninjoroge005@gmail.com",        icon: <MdEmail size={18} />,    color: "#ea4335",  label: "Email"    },
   ]
