@@ -66,7 +66,7 @@ const Contact: React.FC = () => {
   return (
     <section
       id="contact"
-      className="min-h-screen flex flex-col justify-center bg-gradient-to-r from-black via-emerald-950 to-black px-4 lg:px-8 py-20"
+      className="min-h-0 flex flex-col justify-center bg-gradient-to-r from-black via-emerald-950 to-black px-4 lg:px-8 py-5"
     >
       <div className="max-w-5xl mx-auto w-full">
 

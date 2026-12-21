@@ -26,10 +26,10 @@ const Hero: React.FC<HeroProps> = ({ onViewRates }) => {
   return (
     <section
       id="home"
-      className="min-h-screen w-full flex flex-col justify-between bg-gradient-to-r from-black via-emerald-950 to-black pt-16 pb-0"
+      className="min-h-0 w-full flex flex-col justify-start bg-gradient-to-r from-black via-emerald-950 to-black pt-16 pb-0"
       style={{ overflowX: "hidden" }}
     >
-      <div className="flex flex-col md:flex-row items-center justify-between w-full max-w-6xl mx-auto gap-10 flex-1 px-4 sm:px-6 lg:px-8 py-12">
+      <div className="flex flex-col md:flex-row items-center justify-between w-full max-w-6xl mx-auto gap-10 flex-1 px-4 sm:px-6 lg:px-8 py-5">
 
         {/* Left — always visible */}
         <div className="flex flex-col items-start w-full md:max-w-xl">

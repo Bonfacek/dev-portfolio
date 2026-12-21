@@ -32,7 +32,7 @@ const Project: React.FC = () => {
   return (
     <section
       id="projects"
-      className="min-h-screen flex flex-col justify-center bg-gradient-to-r from-black via-green-950 to-black px-4 lg:px-8 py-20"
+      className="min-h-0 flex flex-col justify-center bg-gradient-to-r from-black via-green-950 to-black px-4 lg:px-8 py-5"
     >
       <div className="max-w-6xl mx-auto w-full">
 
